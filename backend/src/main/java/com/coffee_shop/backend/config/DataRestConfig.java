@@ -31,6 +31,6 @@ public class DataRestConfig implements RepositoryRestConfigurer {
                 .withItemExposure((metdata, httpMethods) -> httpMethods.disable(unsupportedActions))
                 .withCollectionExposure((metdata, httpMethods) -> httpMethods.disable(unsupportedActions));
 
-        cors.addMapping("/api/**").allowedOrigins("http://localhost:4200");
+        cors.addMapping("/api/**").allowedOrigins("http://localhost:4200", "https://briar3497.github.io");
     }
 }
