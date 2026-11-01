@@ -17,22 +17,22 @@
 }
 
 .menu-item {
-    border: 2px solid #1b130e;
-    border-radius: 5px;
+    border-radius: 10px;
     background-color: #4d3626;
     color: #c09a7f; 
 }
 
-.descrip {
+.item-description {
     border-bottom: 2px solid black;
     border-top: 2px solid black;
     padding: 8px;
     min-height: 80px;
 }
 
-.flavor {
+.item-flavor {
     font-style: italic;
     padding: 8px;
+    border-bottom: 2px solid black;
 }
 
 .item-name {
@@ -46,4 +46,14 @@
     width: 150px;
     justify-content: center;
     margin: auto;
+    padding-bottom: 10px;
+}
+
+.item-price {
+    padding: 8px;
+    font-size: 20px;
+}
+
+.border {
+    border-bottom: 2px solid black;
 }

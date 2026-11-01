@@ -1,13 +1,26 @@
-  <div class="menu">
-@for (product of products; track product.id) {
-
-    <div class="menu-item">
-      <h3 class="item-name">{{ product.name }}</h3>
-      <img [src]="product.imageUrl" [alt]="product.imageAlt">
-      <p class="descrip">{{ product.description }}</p>
-      <p class="price">{{ product.price | currency }}</p>
-    </div>
+<div class="menu">
+@for (item of products(); track item.id) {
+  <table class="menu-item">
+    <tr>
+      <td class="item-name" colspan="2">{{ item.name }}</td>
+    </tr>
+    <tr>
+      <td class="item-image" colspan="2">
+        <img src="{{ item.imageUrl }}" alt="{{ item.imageAlt }}">
+      </td>
+    </tr>
+    <tr>
+      <td class="item-description" colspan="2">{{ item.description }}</td>
+    </tr>
+    <tr>
+      <td class="item-flavor" colspan="2">Flavors: Pumpkin Pie, Strawberry Cheesecake, Butter Pecan, Cookies & Cream</td>
+    </tr>
+    <tr class="text-center">
+      <td class="item-price p-3">${{ item.price }}</td>
+      <td><button class="btn btn-primary">Add to Cart</button></td>
+    </tr>
+  </table>
 } @empty {
-  <p>No products available in the menu.</p>
+  <p>No products found or still loading...</p>
 }
 </div>

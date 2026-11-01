@@ -1,17 +1,16 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, signal } from '@angular/core';
 import { ProductService } from '../../services/product';
 import { Product } from '../../common/product';
-import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-menu-item',
-  imports: [CurrencyPipe],
+  imports: [],
   templateUrl: './menu-item.html',
   styleUrl: './menu-item.css',
 })
 export class MenuItem implements OnInit {
 
-  products: Product[] = [];
+  products = signal<Product[]>([]);
 
   constructor(private productService: ProductService) { }
 
@@ -22,7 +21,7 @@ export class MenuItem implements OnInit {
   listProducts() {
   this.productService.getProducts().subscribe({
   next: (response) => {
-    this.products = response.map((item: any) => {
+    const products = response.map((item: any) => {
       const id = Number(item._links.self.href.split('/').pop());
 
       return new Product(
@@ -37,8 +36,14 @@ export class MenuItem implements OnInit {
       );
     });
 
-    console.log('Mapped products:', this.products);
-    console.log('Product IDs:', this.products.map(p => p.id));
+    this.products.set(products);
+
+    console.log('Mapped products:', this.products());
+    console.log('Product 1:', this.products()[0]);
+    console.log('Product 2:', this.products()[1]);
+    console.log('Product 3:', this.products()[2]);
+    console.log('Product 4:', this.products()[3]);
+    console.log('Product 5:', this.products()[4]);
   },
   error: (error) => {
     console.error('Failed to load products:', error);

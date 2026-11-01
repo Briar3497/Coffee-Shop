@@ -8,8 +8,6 @@ html {
 body {
     display: grid;
     grid-template-rows: 128.7px auto 360px;
-    padding: 2px;
-    width: 98vw;
 }
 
 .title {

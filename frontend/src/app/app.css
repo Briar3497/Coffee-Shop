@@ -4,13 +4,14 @@ header {
     padding: 20px;
     border: 2px solid black;
     color: #c09a7f;
- }
+}
 
 main {
     background-color: #c09a7f;
     border-radius: 5px;
     padding: 20px;
     border: 2px solid black;
+    margin-top: 8vh;
 }
 
 footer {
@@ -27,62 +28,45 @@ footer {
 nav {
     display: grid;
     grid-template-columns: auto auto;
-    grid-template-areas: 
-    "grid-left grid-right";
+    grid-template-areas:
+        "grid-left grid-right";
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: #c09a7f;
- }
-
-.banner {
-    height: 10.75vh;
-    width: 100%;
- }
+}
 
 nav a {
     display: flex;
     color: #c09a7f;
     text-decoration: none;
     align-items: center;
- }
+}
 
-nav > div {
+nav>div {
     display: flex;
-    flex-direction: row; 
- }
+    flex-direction: row;
+}
 
-a > img {
+a>img {
     width: 100px;
- }
+}
 
 #grid-right {
     grid-area: grid-right;
     align-items: center;
     justify-content: space-evenly;
- }
+}
 
 #grid-right a:hover {
     color: white;
     text-decoration: none;
- }
+}
 
 #grid-left {
     grid-area: grid-left;
     justify-content: left;
     align-items: center;
- }
-
-#float {
-    position: fixed;
-    top: 0px;
-    left: 8px;
-    width: 95.2vw;
-    height: 94px;
-    background-color: #4d3626;
-    border-radius: 5px;
-    padding: 20px;
-    border: 2px solid black;
-    color: #c09a7f;
 }
+
 
 /*Footer layout*/
 address {
@@ -96,7 +80,7 @@ address p {
 
 }
 
-.foot-title, .contact {
+.foot-title {
     text-decoration: underline;
 }
 
