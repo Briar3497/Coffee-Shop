@@ -1,6 +1,7 @@
 .about {
     font-size: 20px;
     border-bottom: 2px solid black;
+    padding: 20px;
 }
 
 form {
@@ -11,7 +12,7 @@ form {
 }
 
 fieldset {
-    width: 40vw;
+    width: auto;
 }
 
 label {
@@ -35,9 +36,7 @@ textarea {
 input[type=submit] {
     background-color: #4d3626;
     color: #EAEFEF;
-    width: 150px;
     height: 40px;
-    justify-content: end;
     padding: 10px;
     border-radius: 5px;
     cursor: pointer;
@@ -45,11 +44,6 @@ input[type=submit] {
 
 input[type=submit]:hover {
     color: #f8d678;
-}
-
-#form-flex {
-    display: flex;
-    flex-direction: row;
 }
 
 #form-flex > label {

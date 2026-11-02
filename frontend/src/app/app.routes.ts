@@ -5,9 +5,10 @@ import { AboutUs } from './components/about-us/about-us';
 import { Home } from './components/home/home';
 
 export const routes: Routes = [
-    {path: "", redirectTo: "home", pathMatch: "full"},
     {path: "home", component: Home},
     {path: "menu", component: Menu},
     {path: "events", component: Events},
-    {path: "about-us", component: AboutUs}
+    {path: "about-us", component: AboutUs},
+    {path: "", redirectTo: "/home", pathMatch: "full"},
+    {path: "**", redirectTo: "/home", pathMatch: "full"}
 ];

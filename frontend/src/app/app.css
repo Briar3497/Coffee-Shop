@@ -8,10 +8,10 @@ header {
 
 main {
     background-color: #c09a7f;
+    padding: 0;
     border-radius: 5px;
-    padding: 20px;
     border: 2px solid black;
-    margin-top: 8vh;
+    margin: 65px 0px 0px 0px;
 }
 
 footer {
@@ -71,11 +71,11 @@ a>img {
 /*Footer layout*/
 address {
     display: flex;
-    gap: 10px;
+    justify-content: space-evenly;
 }
 
 address p {
-    width: 150px;
+    width: auto;
     color: #c09a7f;
 
 }

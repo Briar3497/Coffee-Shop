@@ -1,23 +1,13 @@
-.header-element {
-    font-size: 60px;
-    font-style: italic;
-    text-align: center;
-}
-
 .menu {
     display: grid;
-    grid-template-columns: 32% 32% 32%;
+    grid-template-columns: 30% 30% 30%;
     justify-content: space-evenly;
-    gap: 10px;
-}
-
-.menu-category {
-    padding: 20px;
-    margin-bottom: 60px;
+    gap: 30px;
 }
 
 .menu-item {
     border-radius: 10px;
+    border: 2px solid black;
     background-color: #4d3626;
     color: #c09a7f; 
 }
@@ -26,13 +16,14 @@
     border-bottom: 2px solid black;
     border-top: 2px solid black;
     padding: 8px;
-    min-height: 80px;
+    margin: 0;
 }
 
 .item-flavor {
     font-style: italic;
     padding: 8px;
     border-bottom: 2px solid black;
+    margin: 0;
 }
 
 .item-name {
@@ -50,7 +41,6 @@
 }
 
 .item-price {
-    padding: 8px;
     font-size: 20px;
 }
 

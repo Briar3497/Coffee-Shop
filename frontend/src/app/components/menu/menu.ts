@@ -9,4 +9,10 @@ import { MenuItem } from '../menu-item/menu-item';
 })
 export class Menu {
 
+  ngOnInit(): void {
+    const sidebarToggle = document.getElementById('toggle-btn');
+    sidebarToggle?.addEventListener('click', () => {
+      document.querySelector('#sidebar')?.classList.toggle('expand');
+    });
+  }
 }

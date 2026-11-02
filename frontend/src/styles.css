@@ -1,13 +1,15 @@
 /*Overall layout*/
 html {
-    background-color: #1b130e;
+    background-color: #000000;
     margin: 0;
     padding: 0;
 }
 
 body {
+    background-color: #000000;
     display: grid;
     grid-template-rows: 128.7px auto 360px;
+    font-family: 'Poppins', sans-serif;
 }
 
 .title {

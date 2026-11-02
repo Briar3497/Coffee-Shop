@@ -9,7 +9,7 @@ import { Product } from '../common/product';
 })
 export class ProductService {
 
-  baseUrl: string = 'http://localhost:8080/api/products';
+  baseUrl: string = 'http://localhost:8080/api/products?size=100';
 
   constructor(private httpClient: HttpClient) {}
 
