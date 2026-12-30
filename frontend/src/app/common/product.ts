@@ -6,6 +6,7 @@ export class Product {
                 public imageAlt: string,
                 public description: string,
                 public price: number,
+                public categoryId: number,
                 public createdAt: Date,
                 public updatedAt: Date
             ) {

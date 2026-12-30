@@ -5,6 +5,9 @@ import { AboutUs } from './components/about-us/about-us';
 import { Home } from './components/home/home';
 
 export const routes: Routes = [
+    {path: "category/:categoryId", component: Menu},
+    {path: "category", component: Menu},
+    {path: "products", component: Menu},
     {path: "home", component: Home},
     {path: "menu", component: Menu},
     {path: "events", component: Events},
